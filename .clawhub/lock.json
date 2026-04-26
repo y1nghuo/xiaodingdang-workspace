@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "skills": {
+    "blogwatcher": {
+      "version": "1.0.0",
+      "installedAt": 1775625600103
+    },
+    "playwright-scraper-skill": {
+      "version": "1.2.0",
+      "installedAt": 1775626990696
+    },
+    "xiaohongshu-keyword-collector": {
+      "version": "1.0.2",
+      "installedAt": 1776834659929
+    },
+    "feishu-voice-reply-huoshan": {
+      "version": "1.0.0",
+      "installedAt": 1777090441062
+    },
+    "voice-reply": {
+      "version": "1.0.0",
+      "installedAt": 1777085105630
+    },
+    "faster-whisper-zh": {
+      "version": "1.0.5",
+      "installedAt": 1777115054925
+    }
+  }
+}

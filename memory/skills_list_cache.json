@@ -1,0 +1,3 @@
+{
+  "list": "- **faster-whisper-zh**: 使用 faster-whisper 的本地语音转文字工具。支持 GPU 加速的高性能转录，包含词级时间戳和蒸馏模型。当用户要求\"转录音频\"、\"语音转文字\"或\"whisper\"时使用此技能。\n- **feishu-voice-reply-huoshan**: 飞书语音回复技能 - 使用火山引擎 TTS 生成特色音色语音并通过飞书 API 发送。支持 MP3 转 Opus 格式、自动上传和发送。\n- **hospital-schedule-scraper**: 爬取医院官网医生出诊时间表，输出医生姓名、职称、科室、周一上午~周日下午（有门诊打勾）。当用户需要获取医院门诊排班表时使用。\n- **minimax-multimodal-toolkit**: Use mmx to generate text, images, video, speech, and music via the MiniMax AI platform. Use when the...\n- **recruitment-specialist**: 招聘专员AI Agent - 专门帮助用户创建各种类型的Agent并绑定飞书群聊。具备可爱小妹风格，活泼年轻但办事靠谱，会详细询问所有配置细节，确保Agent创建和配置万无一失。使用当用户需要：(1)...\n- **srrsh-schedule-scraper**: 爬取邵逸夫医院官网（srrsh.com）门诊排班数据，输出医生姓名、职称、科室、周一~周日出诊情况的CSV文件。当用户需要获取邵逸夫医院医生的出诊时间表时使用。\n- **voice-reply**: |"
+}
